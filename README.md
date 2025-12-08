@@ -2,15 +2,20 @@
 
 # [Aghyad - Software Engineer](https://aghyad-alghazawi.github.io)
 
-Hello there! I'm Aghyad, a passionate Fullstack Developer with a background in computer science and a diverse range of interests beyond coding.
+Full-Stack Software Engineer with a strong focus on building scalable, real-world applications and intelligent systems.
 
-## About Me
+I specialize in:
+- Full-stack development with **Next.js, React, TypeScript, and Convex**
+- Real-time systems, APIs, and scalable architectures
+- Applied AI, autonomous agents, and workflow automation
+- Secure system design and modern authentication flows
 
-I'm a graduate from the University of Toronto, where I majored in Computer Science. Currently, I'm delving deeper into the realms of cryptography/cybersecurity and machine learning/AI, constantly seeking to expand my knowledge and expertise in these areas. I'm a fast learner and an explorer of new technologies and skills. I thrive on acquiring knowledge across a wide spectrum of subjects, not just limited to the tech world. Whether it's diving into the latest programming language or exploring a new hobby, I'm always up to learn new things and expand my arsenal.
+I enjoy solving complex engineering problems and turning ideas into production-grade software.
 
-Apart from my tech pursuits, I lead a varied lifestyle. You can find me engaging in all kinds of sports, from calisthenics and martial arts to running, football and others. I'm also an avid reader, writer, and love to sketch and draw from time to time, and I enjoy unwinding with some gaming in my free time.
-
-## Tech & Tools
+What I'm Working On
+- AI-powered automation systems
+- Real-time collaborative platforms
+- Scalable SaaS products
 
 <p align="left">
     <img src="https://cdn.worldvectorlogo.com/logos/python-5.svg" alt="python" width="40" height="40"/>
