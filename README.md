@@ -17,6 +17,8 @@ What I'm Working On
 - Real-time collaborative platforms
 - Scalable SaaS products
 
+## Stack
+
 <p align="left">
     <img src="https://cdn.worldvectorlogo.com/logos/python-5.svg" alt="python" width="40" height="40"/>
     <img src="https://cdn.worldvectorlogo.com/logos/c.svg" alt="cplusplus" width="40" height="40"/>
