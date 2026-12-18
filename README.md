@@ -1,6 +1,6 @@
 ![thumbnail](https://github.com/user-attachments/assets/d36790a7-1729-496e-bf03-d6eb6a63a197)
 
-# [Aghyad - Software Engineer](https://aghyad-alghazawi.github.io)
+# [Aghyad - Software Engineer](https://aukelya.github.io)
 
 Full-Stack Software Engineer with a strong focus on building scalable, real-world applications and intelligent systems.
 
@@ -31,13 +31,13 @@ What I'm Working On
 
 <p align="left">
     <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-    <img src="https://github.com/aghyad-alghazawi/aghyad-alghazawi/assets/173650924/b39651ab-12a8-46b0-ab6a-12cec296ea05" alt="next-js" width="40" height="40"/>
+    <img src="https://github.com/aukelya/assets/173650924/b39651ab-12a8-46b0-ab6a-12cec296ea05" alt="next-js" width="40" height="40"/>
     <img src="https://cdn.worldvectorlogo.com/logos/react-2.svg" alt="react" width="40" height="40"/>
     <img src="https://cdn.worldvectorlogo.com/logos/nodejs-3.svg" alt="node-js" width="40" height="40"/>
     <img src="https://cdn.worldvectorlogo.com/logos/jquery-4.svg" alt="jquery" width="40" height="40"/>
     <img src="https://cdn.worldvectorlogo.com/logos/tailwindcss.svg" alt="tailwindcss" width="40" height="40"/>
     <img src="https://cdn.worldvectorlogo.com/logos/framer-motion.svg" alt="framer-motion" width="40" height="40"/>
-    <img src="https://github.com/aghyad-alghazawi/aghyad-alghazawi/assets/173650924/b0059cda-c65c-4516-afc3-ecb2e4762d59" alt="three.js" width="40" height="40"/>
+    <img src="https://github.com/aukelya/aukelya/assets/173650924/b0059cda-c65c-4516-afc3-ecb2e4762d59" alt="three.js" width="40" height="40"/>
 </p>
 
 <p align="left">
@@ -68,8 +68,8 @@ What I'm Working On
 
 <p align="left">
     <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-    <img src="https://github.com/aghyad-alghazawi/aghyad-alghazawi/assets/173650924/61709d84-66e9-40b4-bd41-87af8a8466bc" alt="unity" width="40" height="40"/>
-    <img src="https://github.com/aghyad-alghazawi/aghyad-alghazawi/assets/173650924/4f13df2c-1897-4c2f-a42c-68275a2a1c8c" alt="unreal" width="40" height="40"/>
+    <img src="https://github.com/aukelya/assets/173650924/61709d84-66e9-40b4-bd41-87af8a8466bc" alt="unity" width="40" height="40"/>
+    <img src="https://github.com/aukelya/assets/173650924/4f13df2c-1897-4c2f-a42c-68275a2a1c8c" alt="unreal" width="40" height="40"/>
 </p>
 
 ## Projects
@@ -94,14 +94,14 @@ Let's connect and build something awesome together!
 ## Support
 
 Every contribution helps me alot 😊 <br>
-[<img src="https://cdn.worldvectorlogo.com/logos/paypal-3.svg" alt="PayPal" width="100" height="100">](https://paypal.me/drdarkflames)
+[<img src="https://cdn.worldvectorlogo.com/logos/paypal-3.svg" alt="PayPal" width="100" height="100">](https://paypal.me/aukelya)
 -->
 
 ## Stats
 
 <div style="display:flex; flex-flow: column;">
-    <img src="https://github-readme-stats.vercel.app/api?username=aghyad-alghazawi&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" style="width: 100%;">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=aghyad-alghazawi&theme=midnight-purple&hide_border=true" alt="GitHub Streak" style=" width: 100%;">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aghyad-alghazawi&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="GitHub Top Languages" style="width: 100%;">
+    <img src="https://github-readme-stats.vercel.app/api?username=aukelya&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" style="width: 100%;">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=aukelya&theme=midnight-purple&hide_border=true" alt="GitHub Streak" style=" width: 100%;">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aukelya&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="GitHub Top Languages" style="width: 100%;">
 </div>
 
