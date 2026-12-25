@@ -1,6 +1,6 @@
 ![thumbnail](https://github.com/user-attachments/assets/d36790a7-1729-496e-bf03-d6eb6a63a197)
 
-# [Aghyad - Software Engineer](https://aukelya.github.io)
+# [Arya - Software Engineer](https://aukelya.github.io)
 
 Full-Stack Software Engineer with a strong focus on building scalable, real-world applications and intelligent systems.
 
